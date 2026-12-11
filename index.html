@@ -1,168 +1,970 @@
-DE Digital Environment
-Systems Information Experience Security & Ethics Sources
-DEVOPS STRATEGY / DIGITAL ARCHITECTURE
 
-PROJECT TITLE
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-Building a thoughtful
-digital environment.
-A strategic blueprint for designing, organizing, and maintaining a digital environment that is dependable, accessible, secure, and ready to evolve.
+    <meta name="description" content="A strategic overview of digital environment development.">
 
-Explore the strategy ↓
-DigitalCore
-DATA PEOPLE SYSTEMS TRUST
-01 / INTRODUCTION DESIGN WITH PURPOSE · BUILD FOR CHANGE
-01 — FOUNDATION
+    <title>Digital Environment Development</title>
 
-Systems design, engineering
-& organization
-A successful digital environment begins with a well-planned technical foundation. Architecture decisions should support business goals while balancing performance, reliability, cost, and the ability to grow.
+    <link rel="stylesheet" href="css/style.css">
+</head>
 
-⌘
-Architecture & infrastructure
-Select infrastructure that fits the system's needs: cloud services, servers, networks, storage, and the software platform. Define how components communicate and where responsibilities belong.
+<body>
 
-Strategic focus: choose maintainable components and avoid unnecessary complexity.
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="nav container">
+            <a class="brand" href="#intro">
+                <span class="brand-mark">DE</span>
+                <span>Digital Environment</span>
+            </a>
 
-↗
-Scalability & reliability
-Plan for changing workloads through capacity planning, modular services, load balancing, backups, and recovery procedures. Monitor availability and performance so issues can be identified early.
+            <div class="nav-links">
+                <a href="#systems">Systems</a>
+                <a href="#architecture">Information</a>
+                <a href="#experience">Experience</a>
+                <a href="#security">Security & Ethics</a>
+                <a href="#sources">Sources</a>
+            </div>
+        </nav>
+    </header>
 
-Strategic focus: design for expected growth and graceful recovery from failure.
 
-⟳
-DevOps & delivery
-Bring development and operations together through shared ownership, version control, automated testing, continuous integration, and controlled deployment. Document workflows so teams can repeat them consistently.
+    <main>
 
-Strategic focus: make changes traceable, testable, and repeatable.
+        <!-- SECTION 1: INTRODUCTION -->
+        <section class="hero section" id="intro">
 
-ARCHITECT'S PRIORITY
-Build an environment that can be operated and improved, not merely launched. Define ownership, service expectations, monitoring, and maintenance responsibilities from the beginning.
+            <div class="hero-grid container">
 
-02 — STRUCTURE
+                <div class="hero-copy">
 
-Content & information
-architecture
-Information architecture determines how content and data are organized, labeled, connected, and found. A clear structure helps people understand where they are and how to reach what they need.
+                    <p class="eyebrow">
+                        DEVOPS STRATEGY / DIGITAL ARCHITECTURE
+                    </p>
 
-A SIMPLE INFORMATION MODEL
+                    <p class="title-placeholder">
+                        PROJECT TITLE
+                    </p>
 
-Digital environment
-Content
-Pages & media
-Categories
-Navigation
-Menus & links
-Search
-Data
-Records
-Permissions
-A
-Organize around user needs
-Group related information using language and categories that make sense to the people using the system, rather than mirroring internal team structures.
+                    <h1>
+                        Building a
+                        <span>thoughtful</span>
+                        digital environment.
+                    </h1>
 
-B
-Create predictable navigation
-Use clear labels, consistent menus, meaningful page titles, and useful search. Keep important information easy to reach and avoid confusing navigation paths.
+                    <p class="hero-lead">
+                        A strategic blueprint for designing, organizing,
+                        and maintaining a digital environment that is
+                        dependable, accessible, secure, and ready to evolve.
+                    </p>
 
-C
-Manage information responsibly
-Establish standards for data quality, ownership, retention, backups, and access. Keep content accurate and remove outdated or duplicate information.
+                    <a class="primary-link" href="#systems">
+                        Explore the strategy ↓
+                    </a>
 
-ARCHITECT'S PRIORITY
-Information should be findable, understandable, and trustworthy. Test labels and navigation with real users before the structure becomes difficult to change.
+                </div>
 
-03 — HUMAN EXPERIENCE
 
-User experience &
-visual design
-The interface is where people experience the system. Good user experience makes tasks understandable and efficient, while visual design creates a consistent presentation that supports rather than distracts from the content.
+                <!-- Decorative digital illustration -->
+                <div class="hero-visual"
+                     role="img"
+                     aria-label="Illustration of connected digital systems">
 
-01USABILITY
-Make tasks intuitive
-Use familiar patterns, clear instructions, helpful feedback, and straightforward workflows. Reduce unnecessary steps and prevent avoidable user errors.
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
 
-02ACCESSIBILITY
-Design for everyone
-Support keyboard navigation, readable contrast, descriptive labels, text alternatives, and layouts that work with assistive technologies.
+                    <div class="core">
+                        <span>Digital</span>
+                        <strong>Core</strong>
+                    </div>
 
-AgReadable contrast
-03RESPONSIVE DESIGN
-Adapt across devices
-Use flexible layouts and scalable text so content remains usable on phones, tablets, laptops, and larger displays.
+                    <span class="node node-one">DATA</span>
+                    <span class="node node-two">PEOPLE</span>
+                    <span class="node node-three">SYSTEMS</span>
+                    <span class="node node-four">TRUST</span>
 
-04VISUAL SYSTEM
-Build visual consistency
-Define a restrained color palette, typography, spacing, buttons, and reusable components. Consistency helps users recognize patterns and navigate confidently.
+                </div>
 
-DESIGN TOKENS
-ARCHITECT'S PRIORITY
-Evaluate design decisions through user testing and accessibility checks. A polished interface is only successful when people can use it effectively.
+            </div>
 
-04 — TRUST & RESPONSIBILITY
+            <div class="hero-bottom container">
+                <span>01 / INTRODUCTION</span>
+                <span>DESIGN WITH PURPOSE · BUILD FOR CHANGE</span>
+            </div>
 
-Security & ethics
-Security and ethics must be considered throughout the development lifecycle. Protecting systems and data preserves user trust, reduces organizational risk, and supports responsible use of technology.
+        </section>
 
-◇
-SECURITY BY DESIGN
 
-Protect the environment at every layer.
-Security is not a final checklist. It is an ongoing practice that informs architecture, development, deployment, and operations.
 
-PREVENTDETECTRESPONDRECOVER
-01
-Identity & access control
-Use strong authentication, least-privilege permissions, and role-based access. Review accounts and permissions regularly.
+        <!-- SECTION 2: SYSTEMS DESIGN, ENGINEERING, AND ORGANIZATION -->
+        <section class="content-section section" id="systems">
 
-02
-Data protection & privacy
-Encrypt sensitive information in transit and at rest. Collect only necessary data, explain how it is used, and define retention and deletion practices.
+            <div class="container">
 
-03
-Secure development
-Review code, manage dependencies, test for vulnerabilities, keep software updated, and include security checks in the delivery pipeline.
+                <div class="section-heading">
 
-04
-Ethical responsibility
-Consider fairness, transparency, accessibility, and potential harm. Avoid deceptive design and make accountability for automated decisions clear.
+                    <p class="eyebrow">01 — FOUNDATION</p>
 
-ARCHITECT'S PRIORITY
-Make trust measurable through risk reviews, security testing, clear privacy practices, and accountable decision-making.
+                    <h2>
+                        Systems design, engineering
+                        <br>
+                        <span>& organization</span>
+                    </h2>
 
-REFERENCE DESK
+                    <p class="section-intro">
+                        A successful digital environment begins with a
+                        well-planned technical foundation. Architecture
+                        decisions should support business goals while
+                        balancing performance, reliability, cost, and
+                        the ability to grow.
+                    </p>
 
-Sources & further reading
-The following standards and professional resources support the principles discussed throughout this strategic overview.
+                </div>
 
-Google. (2016). Site Reliability Engineering: How Google Runs Production Systems.
-Guidance on reliability, monitoring, automation, incident response, and operating production services.
 
-Read the online book ↗
-SYSTEMS & DEVOPS
-Yale University. Site Mapping and Information Architecture.
-Practical guidance for organizing content, creating site hierarchy, and improving findability.
+                <div class="feature-grid">
 
-Read the guide ↗
-INFORMATION DESIGN
-World Wide Web Consortium (W3C). (2023). Web Content Accessibility Guidelines (WCAG) 2.2.
-International recommendations for making web content more accessible to people with disabilities.
+                    <article class="feature-card">
 
-Read the standard ↗
-USER EXPERIENCE
-National Institute of Standards and Technology (NIST). (2024). The NIST Cybersecurity Framework (CSF) 2.0.
-A framework for understanding, assessing, prioritizing, and communicating cybersecurity risk.
+                        <div class="card-icon">⌘</div>
 
-Read the publication ↗
-SECURITY & RISK
-OWASP Foundation. (2025). Application Security Verification Standard (ASVS) 5.0.0.
-A set of requirements for designing, developing, and testing secure web applications and services.
+                        <h3>Architecture & Infrastructure</h3>
 
-Read the standard ↗
-SECURE ENGINEERING
-Accessed December 10, 2026. Sources are provided for further reading; adapt citation formatting to your instructor's required style.
+                        <p>
+                            Select infrastructure that fits the system's
+                            needs: cloud services, servers, networks,
+                            storage, and the software platform. Define how
+                            components communicate and where responsibilities
+                            belong.
+                        </p>
 
-DEDigital Environment
-Strategic foundations for a reliable, accessible, and responsible digital future.
+                        <p class="card-note">
+                            Strategic focus: choose maintainable components
+                            and avoid unnecessary complexity.
+                        </p>
 
-Back to top ↑
+                    </article>
+
+
+                    <article class="feature-card">
+
+                        <div class="card-icon">↗</div>
+
+                        <h3>Scalability & Reliability</h3>
+
+                        <p>
+                            Plan for changing workloads through capacity
+                            planning, modular services, load balancing,
+                            backups, and recovery procedures. Monitor
+                            availability and performance so issues can
+                            be identified early.
+                        </p>
+
+                        <p class="card-note">
+                            Strategic focus: design for expected growth
+                            and graceful recovery from failure.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature-card">
+
+                        <div class="card-icon">⟳</div>
+
+                        <h3>DevOps & Delivery</h3>
+
+                        <p>
+                            Bring development and operations together
+                            through shared ownership, version control,
+                            automated testing, continuous integration,
+                            and controlled deployment. Document workflows
+                            so teams can repeat them consistently.
+                        </p>
+
+                        <p class="card-note">
+                            Strategic focus: make changes traceable,
+                            testable, and repeatable.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="callout">
+
+                    <span class="callout-label">
+                        ARCHITECT'S PRIORITY
+                    </span>
+
+                    <p>
+                        Build an environment that can be
+                        <strong>operated and improved</strong>,
+                        not merely launched. Define ownership,
+                        service expectations, monitoring, and
+                        maintenance responsibilities from the beginning.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION 3: CONTENT AND INFORMATION ARCHITECTURE -->
+        <section class="content-section section section-alt"
+                 id="architecture">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">02 — STRUCTURE</p>
+
+                    <h2>
+                        Content & Information
+                        <br>
+                        <span>Architecture</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        Information architecture determines how content
+                        and data are organized, labeled, connected, and
+                        found. A clear structure helps people understand
+                        where they are and how to reach what they need.
+                    </p>
+
+                </div>
+
+
+                <div class="architecture-layout">
+
+
+                    <!-- Information architecture illustration -->
+                    <div class="architecture-visual">
+
+                        <p class="visual-label">
+                            A SIMPLE INFORMATION MODEL
+                        </p>
+
+                        <div class="map-root">
+                            Digital Environment
+                        </div>
+
+                        <div class="map-branches">
+
+                            <div class="map-branch">
+
+                                <span class="branch-line"></span>
+
+                                <div class="map-child">
+                                    Content
+                                </div>
+
+                                <div class="map-leaf">
+                                    Pages & Media
+                                </div>
+
+                                <div class="map-leaf">
+                                    Categories
+                                </div>
+
+                            </div>
+
+
+                            <div class="map-branch">
+
+                                <span class="branch-line"></span>
+
+                                <div class="map-child">
+                                    Navigation
+                                </div>
+
+                                <div class="map-leaf">
+                                    Menus & Links
+                                </div>
+
+                                <div class="map-leaf">
+                                    Search
+                                </div>
+
+                            </div>
+
+
+                            <div class="map-branch">
+
+                                <span class="branch-line"></span>
+
+                                <div class="map-child">
+                                    Data
+                                </div>
+
+                                <div class="map-leaf">
+                                    Records
+                                </div>
+
+                                <div class="map-leaf">
+                                    Permissions
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="priority-list">
+
+                        <article class="priority-item">
+
+                            <span class="priority-number">A</span>
+
+                            <div>
+
+                                <h3>Organize Around User Needs</h3>
+
+                                <p>
+                                    Group related information using language
+                                    and categories that make sense to the
+                                    people using the system, rather than
+                                    mirroring internal team structures.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="priority-item">
+
+                            <span class="priority-number">B</span>
+
+                            <div>
+
+                                <h3>Create Predictable Navigation</h3>
+
+                                <p>
+                                    Use clear labels, consistent menus,
+                                    meaningful page titles, and useful
+                                    search. Keep important information
+                                    easy to reach and avoid confusing
+                                    navigation paths.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="priority-item">
+
+                            <span class="priority-number">C</span>
+
+                            <div>
+
+                                <h3>Manage Information Responsibly</h3>
+
+                                <p>
+                                    Establish standards for data quality,
+                                    ownership, retention, backups, and
+                                    access. Keep content accurate and
+                                    remove outdated or duplicate information.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <div class="callout">
+
+                    <span class="callout-label">
+                        ARCHITECT'S PRIORITY
+                    </span>
+
+                    <p>
+                        Information should be
+                        <strong>findable, understandable, and trustworthy.</strong>
+                        Test labels and navigation with real users before
+                        the structure becomes difficult to change.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION 4: USER EXPERIENCE AND VISUAL DESIGN -->
+        <section class="content-section section"
+                 id="experience">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">03 — HUMAN EXPERIENCE</p>
+
+                    <h2>
+                        User Experience &
+                        <br>
+                        <span>Visual Design</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        The interface is where people experience the system.
+                        Good user experience makes tasks understandable
+                        and efficient, while visual design creates a
+                        consistent presentation that supports rather
+                        than distracts from the content.
+                    </p>
+
+                </div>
+
+
+                <div class="experience-grid">
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-top">
+                            <span>01</span>
+                            <span class="mini-tag">USABILITY</span>
+                        </div>
+
+                        <h3>Make Tasks Intuitive</h3>
+
+                        <p>
+                            Use familiar patterns, clear instructions,
+                            helpful feedback, and straightforward workflows.
+                            Reduce unnecessary steps and prevent avoidable
+                            user errors.
+                        </p>
+
+                        <div class="micro-lines">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-top">
+                            <span>02</span>
+                            <span class="mini-tag">ACCESSIBILITY</span>
+                        </div>
+
+                        <h3>Design for Everyone</h3>
+
+                        <p>
+                            Support keyboard navigation, readable contrast,
+                            descriptive labels, text alternatives, and
+                            layouts that work with assistive technologies.
+                        </p>
+
+                        <div class="contrast-demo">
+                            <span>Ag</span>
+                            <span>Readable contrast</span>
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-top">
+                            <span>03</span>
+                            <span class="mini-tag">RESPONSIVE DESIGN</span>
+                        </div>
+
+                        <h3>Adapt Across Devices</h3>
+
+                        <p>
+                            Use flexible layouts and scalable text so
+                            content remains usable on phones, tablets,
+                            laptops, and larger displays.
+                        </p>
+
+                        <div class="device-demo">
+                            <span class="device-phone"></span>
+                            <span class="device-tablet"></span>
+                            <span class="device-desktop"></span>
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-top">
+                            <span>04</span>
+                            <span class="mini-tag">VISUAL SYSTEM</span>
+                        </div>
+
+                        <h3>Build Visual Consistency</h3>
+
+                        <p>
+                            Define a restrained color palette, typography,
+                            spacing, buttons, and reusable components.
+                            Consistency helps users recognize patterns
+                            and navigate confidently.
+                        </p>
+
+                        <div class="swatches">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <span>DESIGN TOKENS</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="callout">
+
+                    <span class="callout-label">
+                        ARCHITECT'S PRIORITY
+                    </span>
+
+                    <p>
+                        Evaluate design decisions through
+                        <strong>user testing and accessibility checks.</strong>
+                        A polished interface is only successful when
+                        people can use it effectively.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION 5: SECURITY AND ETHICS -->
+        <section class="content-section section section-alt"
+                 id="security">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">04 — TRUST & RESPONSIBILITY</p>
+
+                    <h2>
+                        Security
+                        <span>& Ethics</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        Security and ethics must be considered throughout
+                        the development lifecycle. Protecting systems and
+                        data preserves user trust, reduces organizational
+                        risk, and supports responsible use of technology.
+                    </p>
+
+                </div>
+
+
+                <div class="security-layout">
+
+
+                    <div class="security-panel">
+
+                        <div class="shield">◇</div>
+
+                        <p class="visual-label">
+                            SECURITY BY DESIGN
+                        </p>
+
+                        <h3>
+                            Protect the environment at every layer.
+                        </h3>
+
+                        <p>
+                            Security is not a final checklist. It is
+                            an ongoing practice that informs architecture,
+                            development, deployment, and operations.
+                        </p>
+
+                        <div class="security-tags">
+                            <span>PREVENT</span>
+                            <span>DETECT</span>
+                            <span>RESPOND</span>
+                            <span>RECOVER</span>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="security-points">
+
+
+                        <article class="security-item">
+
+                            <span class="security-symbol">01</span>
+
+                            <div>
+
+                                <h3>Identity & Access Control</h3>
+
+                                <p>
+                                    Use strong authentication, least-privilege
+                                    permissions, and role-based access.
+                                    Review accounts and permissions regularly.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <article class="security-item">
+
+                            <span class="security-symbol">02</span>
+
+                            <div>
+
+                                <h3>Data Protection & Privacy</h3>
+
+                                <p>
+                                    Encrypt sensitive information in transit
+                                    and at rest. Collect only necessary data,
+                                    explain how it is used, and define
+                                    retention and deletion practices.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <article class="security-item">
+
+                            <span class="security-symbol">03</span>
+
+                            <div>
+
+                                <h3>Secure Development</h3>
+
+                                <p>
+                                    Review code, manage dependencies,
+                                    test for vulnerabilities, keep software
+                                    updated, and include security checks
+                                    in the delivery pipeline.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <article class="security-item">
+
+                            <span class="security-symbol">04</span>
+
+                            <div>
+
+                                <h3>Ethical Responsibility</h3>
+
+                                <p>
+                                    Consider fairness, transparency,
+                                    accessibility, and potential harm.
+                                    Avoid deceptive design and make
+                                    accountability for automated decisions clear.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <div class="callout">
+
+                    <span class="callout-label">
+                        ARCHITECT'S PRIORITY
+                    </span>
+
+                    <p>
+                        Make trust measurable through
+                        <strong>risk reviews, security testing,
+                        clear privacy practices, and accountable
+                        decision-making.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SOURCES -->
+        <section class="sources-section section" id="sources">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">REFERENCE DESK</p>
+
+                    <h2>
+                        Sources &
+                        <span>Further Reading</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        The following standards and professional resources
+                        support the principles discussed throughout this
+                        strategic overview.
+                    </p>
+
+                </div>
+
+
+                <ol class="source-list">
+
+
+                    <li>
+
+                        <div>
+
+                            <strong>
+                                Google. (2016).
+                                <em>
+                                    Site Reliability Engineering:
+                                    How Google Runs Production Systems.
+                                </em>
+                            </strong>
+
+                            <p>
+                                Guidance on reliability, monitoring,
+                                automation, incident response, and
+                                operating production services.
+                            </p>
+
+                            <a href="https://sre.google/sre-book/table-of-contents/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Read the online book ↗
+                            </a>
+
+                        </div>
+
+                        <span class="source-type">
+                            SYSTEMS & DEVOPS
+                        </span>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <div>
+
+                            <strong>
+                                Yale University.
+                                <em>
+                                    Site Mapping and Information Architecture.
+                                </em>
+                            </strong>
+
+                            <p>
+                                Practical guidance for organizing content,
+                                creating site hierarchy, and improving
+                                findability.
+                            </p>
+
+                            <a href="https://usability.yale.edu/ux/plan/establish-structure-findability/site-mapping-and-information-architecture"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Read the guide ↗
+                            </a>
+
+                        </div>
+
+                        <span class="source-type">
+                            INFORMATION DESIGN
+                        </span>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <div>
+
+                            <strong>
+                                World Wide Web Consortium (W3C). (2023).
+                                <em>
+                                    Web Content Accessibility Guidelines
+                                    (WCAG) 2.2.
+                                </em>
+                            </strong>
+
+                            <p>
+                                International recommendations for making
+                                web content more accessible to people
+                                with disabilities.
+                            </p>
+
+                            <a href="https://www.w3.org/TR/WCAG22/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Read the standard ↗
+                            </a>
+
+                        </div>
+
+                        <span class="source-type">
+                            USER EXPERIENCE
+                        </span>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <div>
+
+                            <strong>
+                                National Institute of Standards and
+                                Technology (NIST). (2024).
+                                <em>
+                                    The NIST Cybersecurity Framework (CSF) 2.0.
+                                </em>
+                            </strong>
+
+                            <p>
+                                A framework for understanding, assessing,
+                                prioritizing, and communicating
+                                cybersecurity risk.
+                            </p>
+
+                            <a href="https://doi.org/10.6028/NIST.CSWP.29"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Read the publication ↗
+                            </a>
+
+                        </div>
+
+                        <span class="source-type">
+                            SECURITY & RISK
+                        </span>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <div>
+
+                            <strong>
+                                OWASP Foundation. (2025).
+                                <em>
+                                    Application Security Verification
+                                    Standard (ASVS) 5.0.0.
+                                </em>
+                            </strong>
+
+                            <p>
+                                A set of requirements for designing,
+                                developing, and testing secure web
+                                applications and services.
+                            </p>
+
+                            <a href="https://asvs.owasp.org/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Read the standard ↗
+                            </a>
+
+                        </div>
+
+                        <span class="source-type">
+                            SECURE ENGINEERING
+                        </span>
+
+                    </li>
+
+                </ol>
+
+
+                <p class="source-note">
+                    Accessed December 10, 2026.
+                    Adapt citation formatting to your instructor's
+                    required style.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="brand" href="#intro">
+                <span class="brand-mark">DE</span>
+                <span>Digital Environment</span>
+            </a>
+
+            <p>
+                Strategic foundations for a reliable,
+                accessible, and responsible digital future.
+            </p>
+
+            <a href="#intro" class="back-top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
